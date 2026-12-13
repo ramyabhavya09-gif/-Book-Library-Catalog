@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Library Catalog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📚 Book Library Catalog</h1>
+        <p>Manage your personal book collection</p>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Add New Book</h2>
+
+            <input type="text" id="title" placeholder="Book Title">
+            <input type="text" id="author" placeholder="Author Name">
+            <input type="text" id="genre" placeholder="Book Genre">
+
+            <select id="availability">
+                <option value="Available">Available</option>
+                <option value="Borrowed">Borrowed</option>
+            </select>
+
+            <button onclick="addBook()">Add Book</button>
+        </section>
+
+        <section class="library-section">
+            <h2>My Library</h2>
+
+            <input type="text" id="search"
+            placeholder="Search books..."
+            oninput="displayBooks()">
+
+            <p id="bookCount"></p>
+
+            <div id="bookList" class="book-list"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Nexus Five | Book Library Catalog</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+  </html>
+  
